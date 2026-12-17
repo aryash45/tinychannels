@@ -641,6 +641,7 @@ fn email_definition() -> ChannelDefinition {
                     required: false,
                     placeholder: "Authentication-Results id of your mail server, e.g. mx.google.com; needed for listed senders",
                     default_bool: None,
+                    options: None,
                 },
             ],
             auth_action: None,
